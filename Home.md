@@ -1,6 +1,6 @@
 Welcome to the vale-quanto-pesa wiki!
 
-Ex.
+## Ex.
 ```json
 {
     "nome_alimento": "Leite de vaca",
@@ -28,10 +28,9 @@ Ex.
     },
 	"fontes": ["Embrapa"]
 }
-´´´
+
 
 modelo:
-´´´json
 {
     "nome_alimento": "Leite de vaca",
     "ingredientes": ["Vaca"],
@@ -41,7 +40,7 @@ modelo:
 		"etapa_3": "Ordenha da vaca"
     },
     "origem": {
-        "animal": True,
+        "animal": true,
         "vegetal": null,
         "mineral": null
     },
