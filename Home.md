@@ -1,7 +1,8 @@
 Welcome to the vale-quanto-pesa wiki!
 
 ## Ex.
-usando o pstman vá até post > body > raw
+usando o postman vá até post > body > raw
+url para o post = http://127.0.0.1:8000/novo/produto/
 ```json
 {
     "nome_alimento": "Leite de vaca",
