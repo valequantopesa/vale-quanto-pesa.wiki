@@ -1,6 +1,7 @@
 Welcome to the vale-quanto-pesa wiki!
 
 ## Ex.
+usando o pstman vá até post > body > raw
 ```json
 {
     "nome_alimento": "Leite de vaca",
